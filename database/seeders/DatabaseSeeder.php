@@ -243,5 +243,7 @@ Staff: bay notes and appointments."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
